@@ -9,7 +9,7 @@
       "effective_date": "2025-01-17",
       "status": "ACTIVE",
       "source_url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
-      "description": "Digital Operational Resilience Act — ICT risk and operational resilience for financial entities (Chapters II–VI)",
+      "description": "Digital Operational Resilience Act \u2014 clause-level mapping across Chapters II\u2013VI for financial entities' ICT risk, incident, testing and third-party requirements",
       "titles": [
         {
           "number": "Chapter II",
@@ -36,11 +36,11 @@
               ]
             },
             {
-              "number": "Articles 6, 8–14",
+              "number": "Articles 6, 8\u201314",
               "text": "ICT risk management framework",
               "requirements": [
                 {
-                  "text": "Financial entities shall implement, maintain and continuously govern a comprehensive ICT risk management framework covering identification, protection, detection, response, recovery and lessons-learned across the ICT risk life cycle (Articles 6 and 8–14), including risks posed by AI systems.",
+                  "text": "Financial entities shall implement, maintain and continuously govern a comprehensive ICT risk management framework covering identification, protection, detection, response, recovery and lessons-learned across the ICT risk life cycle (Articles 6 and 8\u201314), including risks posed by AI systems.",
                   "mandatory": true,
                   "rationale": "A documented life-cycle framework keeps ICT and AI-related risk under continuous governance rather than point-in-time assessment.",
                   "controls": [
@@ -57,6 +57,190 @@
                   ]
                 }
               ]
+            },
+            {
+              "number": "Article 7",
+              "text": "ICT systems, protocols and tools",
+              "requirements": [
+                {
+                  "text": "Financial entities must use and keep updated the ICT systems, protocols and tools that run their activities: appropriate to the scale of what they support, reliable, able to process the required data and absorb peak volumes, and protected against unauthorised access over the whole life cycle (Article 7).",
+                  "mandatory": true,
+                  "rationale": "Well-maintained, appropriately scaled infrastructure is the precondition for every other resilience control, and it is where AI-serving compute and model endpoints normally sit.",
+                  "controls": [
+                    {
+                      "description": "Maintain an inventory of production ICT systems and tools with ownership, version and patch state, and record the decommissioning of obsolete components.",
+                      "type": "DOCUMENTATION",
+                      "status": "DRAFT"
+                    },
+                    {
+                      "description": "Review capacity and reliability of systems supporting AI workloads against peak-load expectations before and after material model changes.",
+                      "type": "TESTING",
+                      "status": "DRAFT"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "number": "Article 8",
+              "text": "Identification of ICT assets and risks",
+              "requirements": [
+                {
+                  "text": "Financial entities shall identify, classify and document the business functions their ICT supports, the information and ICT assets behind them, and their dependencies and sources of ICT risk, including exposure arising from other financial entities; they shall review the mapping and risk scenarios at least yearly and on every major infrastructure or process change, and keep inventories of assets and third-party-dependent processes current (Article 8).",
+                  "mandatory": true,
+                  "rationale": "The identification layer is what makes the framework evidence-based: without an asset and dependency map, neither AI nor conventional ICT risk can be scoped or reviewed.",
+                  "controls": [
+                    {
+                      "description": "Keep a documented asset-and-dependency map covering AI models, training and inference pipelines, and their hosting, refreshed at least annually and on major change.",
+                      "type": "DOCUMENTATION",
+                      "status": "DRAFT"
+                    },
+                    {
+                      "description": "Run a periodic risk-scenario review that asks which sources of ICT risk \u2014 including provider and inter-entity exposure \u2014 the map has newly acquired.",
+                      "type": "REVIEW",
+                      "status": "DRAFT"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "number": "Article 9",
+              "text": "Protection and prevention",
+              "requirements": [
+                {
+                  "text": "Financial entities shall continuously monitor and control the security and functioning of their ICT systems and deploy security policies, procedures, protocols and tools that keep data available, authentic, integral and confidential at rest, in use and in transit; that includes secure transfer, network segregation and access control, cryptographic protections where appropriate, and endpoint, peripheral and cloud-service security aligned with the framework's policies (Article 9).",
+                  "mandatory": true,
+                  "rationale": "Protection controls are the operating layer that limits how an ICT or AI failure or compromise propagates into client data and financial services.",
+                  "controls": [
+                    {
+                      "description": "Document the preventive control set \u2014 identity and access management, encryption in transit and at rest, network segmentation, endpoint and cloud controls \u2014 and map it to critical functions.",
+                      "type": "DOCUMENTATION",
+                      "status": "DRAFT"
+                    },
+                    {
+                      "description": "Review access rights and data-transfer protections for systems that serve or consume AI outputs on a defined cycle.",
+                      "type": "REVIEW",
+                      "status": "DRAFT"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "number": "Article 10",
+              "text": "Detection of anomalies and incidents",
+              "requirements": [
+                {
+                  "text": "Financial entities shall maintain mechanisms that promptly detect anomalous activity and ICT-related incidents, including network performance issues and material single points of failure, with multiple layers of control, defined alert thresholds and automatic alerts to the staff responsible for response; detection mechanisms are regularly tested under the resilience-testing programme, and enough resource is devoted to monitoring user activity, anomalies and cyber-attacks (Article 10).",
+                  "mandatory": true,
+                  "rationale": "Detection is the sense organ of the regime: an AI-assisted process nobody is monitoring cannot produce the incident record DORA requires.",
+                  "controls": [
+                    {
+                      "description": "Define alert thresholds and escalation paths for anomalies on systems supporting critical or important functions, including AI inference endpoints.",
+                      "type": "PROCESS",
+                      "status": "DRAFT"
+                    },
+                    {
+                      "description": "Test detection coverage against known failure and attack patterns and record where monitoring is absent.",
+                      "type": "TESTING",
+                      "status": "DRAFT"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "number": "Article 11",
+              "text": "ICT business continuity policy",
+              "requirements": [
+                {
+                  "text": "Financial entities shall put in place a comprehensive ICT business continuity policy \u2014 either standalone or as part of the overall business continuity policy \u2014 implemented through documented arrangements that keep critical or important functions running, resolve incidents while limiting damage and prioritising recovery, and activate containment and tailored restoration procedures without delay, with the policy integrated into the ICT risk management framework and tested under the resilience-testing programme (Article 11).",
+                  "mandatory": true,
+                  "rationale": "Continuity planning turns framework intent into rehearsed operational behaviour when a supporting system, including an AI service, is unavailable.",
+                  "controls": [
+                    {
+                      "description": "Maintain documented continuity and recovery plans per critical function, with triggers, decision points and named owners.",
+                      "type": "DOCUMENTATION",
+                      "status": "DRAFT"
+                    },
+                    {
+                      "description": "Exercise the continuity plans on a defined cycle and record deviations from the plan.",
+                      "type": "TESTING",
+                      "status": "DRAFT"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "number": "Article 12",
+              "text": "Backup policies and restoration procedures",
+              "requirements": [
+                {
+                  "text": "Financial entities shall develop and document backup policies specifying what data is backed up and how often according to criticality and confidentiality, together with restoration and recovery procedures; backup systems must be activatable without jeopardising security or data integrity, restored from ICT systems segregated from the source system and protected against unauthorised access or corruption, and the procedures are tested at planned intervals (Article 12).",
+                  "mandatory": true,
+                  "rationale": "Restorability is the practical test of whether an organisation can undo data loss or corruption \u2014 including in model artefacts and the data they depend on.",
+                  "controls": [
+                    {
+                      "description": "Keep backup scope and frequency keyed to data criticality, with restore tests evidenced on a scheduled basis.",
+                      "type": "TESTING",
+                      "status": "DRAFT"
+                    },
+                    {
+                      "description": "Verify that backup targets are logically and physically segregated from production and protected against tampering.",
+                      "type": "PROCESS",
+                      "status": "DRAFT"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "number": "Article 13",
+              "text": "Learning and evolving",
+              "requirements": [
+                {
+                  "text": "Financial entities shall have the capability and staff to gather information on vulnerabilities, cyber threats and ICT-related incidents and analyse their likely impact on resilience, and shall conduct a post-incident review after a major ICT-related incident that disrupts core activities \u2014 examining causes, whether procedures were followed and what improvements are required \u2014 communicating resulting changes to competent authorities on request (Article 13).",
+                  "mandatory": true,
+                  "rationale": "The lessons-learned limb is what converts incidents into framework change rather than repeated failure.",
+                  "controls": [
+                    {
+                      "description": "Run a structured post-incident review for major incidents, with findings tracked to closure in the framework documentation.",
+                      "type": "REVIEW",
+                      "status": "DRAFT"
+                    },
+                    {
+                      "description": "Feed threat-intelligence and vulnerability information into the risk-scenario review cycle.",
+                      "type": "MONITORING",
+                      "status": "DRAFT"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "number": "Article 14",
+              "text": "ICT incident communication",
+              "requirements": [
+                {
+                  "text": "Financial entities shall maintain crisis communication plans enabling responsible disclosure of major ICT-related incidents and vulnerabilities to clients, counterparts and the public as appropriate, plus internal and external communication policies that distinguish staff managing the incident from staff who simply need to be informed, with at least one person accountable for the incident communication strategy and public or media contact (Article 14).",
+                  "mandatory": true,
+                  "rationale": "Communications discipline protects clients' ability to act on an incident and keeps disclosure consistent with supervisory and contractual duties.",
+                  "controls": [
+                    {
+                      "description": "Hold a named incident communications owner, pre-approved templates and a stakeholder contact matrix.",
+                      "type": "DOCUMENTATION",
+                      "status": "DRAFT"
+                    },
+                    {
+                      "description": "Rehearse disclosure decisions for scenarios in which an AI-supported service materially affects clients.",
+                      "type": "PROCESS",
+                      "status": "DRAFT"
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -65,11 +249,11 @@
           "text": "ICT-related incidents, testing and data",
           "sections": [
             {
-              "number": "Articles 17–19",
+              "number": "Articles 17\u201319",
               "text": "ICT incident management and reporting",
               "requirements": [
                 {
-                  "text": "Financial entities must establish an ICT incident-management process — classification and reporting of ICT-related incidents, with major ICT-related incidents reported to the competent authority through a single streamlined channel within the regulation's timelines (Articles 17–19).",
+                  "text": "Financial entities must establish an ICT incident-management process \u2014 classification and reporting of ICT-related incidents, with major ICT-related incidents reported to the competent authority through a single streamlined channel within the regulation's timelines (Articles 17\u201319).",
                   "mandatory": true,
                   "rationale": "Structured detection, classification and reporting keeps supervisors and the entity informed of incidents that could involve AI systems.",
                   "controls": [
@@ -92,13 +276,82 @@
               "text": "Centralisation of major-incident reporting (ESA duty)",
               "requirements": [
                 {
-                  "text": "The ESAs, through the Joint Committee, assess the feasibility of further centralising major ICT-related incident reporting through a single EU Hub and report to the EU institutions by 17 January 2025 (Article 21). This is a duty on the authorities, carried for visibility — not an obligation on financial entities.",
+                  "text": "The ESAs, through the Joint Committee, assess the feasibility of further centralising major ICT-related incident reporting through a single EU Hub and report to the EU institutions by 17 January 2025 (Article 21). This is a duty on the authorities, carried for visibility \u2014 not an obligation on financial entities.",
                   "mandatory": false,
                   "rationale": "Recording the authority-side duty keeps the reporting architecture complete and prevents it being mis-read as an entity obligation.",
                   "controls": [
                     {
                       "description": "Track the ESA centralisation report's outcome and flag any change to reporting channels in the incident playbook.",
                       "type": "REVIEW",
+                      "status": "DRAFT"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "number": "Article 17",
+              "text": "ICT-related incident management process",
+              "requirements": [
+                {
+                  "text": "Financial entities shall define, establish and implement a single process to detect, manage and notify ICT-related incidents, recording every incident and significant cyber threat, with procedures for consistent monitoring, handling and follow-up so root causes are identified, documented and addressed, and with early-warning indicators, registered analysts, documented escalation, and the tools needed to manage the process (Article 17).",
+                  "mandatory": true,
+                  "rationale": "A common process is what makes incident data comparable over time and stops locally handled events disappearing from the register.",
+                  "controls": [
+                    {
+                      "description": "Operate one incident register with mandatory root-cause fields and evidence of follow-up closure.",
+                      "type": "PROCESS",
+                      "status": "DRAFT"
+                    },
+                    {
+                      "description": "Maintain early-warning indicators and a documented escalation path from detection to management notification.",
+                      "type": "MONITORING",
+                      "status": "DRAFT"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "number": "Article 18",
+              "text": "Classification of ICT-related incidents and cyber threats",
+              "requirements": [
+                {
+                  "text": "Financial entities shall classify ICT-related incidents and determine their impact using the regulation's criteria \u2014 clients or counterparts and transactions affected and reputational impact, duration and downtime, geographic spread, data loss or corruption, affected critical or important functions or proprietary support infrastructure, service disruption and recoverability, transaction size or number, and estimated damage and gain \u2014 and shall classify significant cyber threats by criticality and potential impact on those same axes; an incident is major when it meets the materiality thresholds set in the technical standards (Article 18).",
+                  "mandatory": true,
+                  "rationale": "Classification is the gate that decides whether the reporting duty attaches, so the criteria need to be applied consistently rather than negotiated per incident.",
+                  "controls": [
+                    {
+                      "description": "Encode the Article 18 criteria in the incident tooling so severity and major-incident status derive from recorded facts.",
+                      "type": "PROCESS",
+                      "status": "DRAFT"
+                    },
+                    {
+                      "description": "Review classification decisions for major incidents to confirm the criteria were applied consistently.",
+                      "type": "REVIEW",
+                      "status": "DRAFT"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "number": "Article 19",
+              "text": "Reporting of major ICT-related incidents",
+              "requirements": [
+                {
+                  "text": "Financial entities shall report major ICT-related incidents to their designated competent authority using the harmonised initial notification and follow-up reports, through a single point of contact; significant credit institutions report to their national authority, which forwards the report to the ECB, Member States may require parallel notification to designated authorities or CSIRTs, and entities may voluntarily notify significant cyber threats of relevance to the financial system, service users or clients (Article 19).",
+                  "mandatory": true,
+                  "rationale": "Reporting timelines and template content are fixed by the regulation and its standards, so late or partial notification is a compliance failure in its own right.",
+                  "controls": [
+                    {
+                      "description": "Track notification deadlines from classification and evidence timely submission of initial, interim and final reports.",
+                      "type": "MONITORING",
+                      "status": "DRAFT"
+                    },
+                    {
+                      "description": "Record voluntary significant-threat notifications and their recipients alongside mandatory reports.",
+                      "type": "DOCUMENTATION",
                       "status": "DRAFT"
                     }
                   ]
@@ -112,11 +365,11 @@
           "text": "Digital operational resilience testing",
           "sections": [
             {
-              "number": "Articles 24–26",
+              "number": "Articles 24\u201326",
               "text": "Resilience testing programme",
               "requirements": [
                 {
-                  "text": "Financial entities shall subject ICT systems, tools and processes to a programme of digital operational resilience testing — vulnerability assessments, gap analyses and like-for-like tests at risk-proportionate frequency, critical functions tested at least yearly by independent parties, plus threat-led penetration testing (TLPT) for significant entities (Articles 24–26).",
+                  "text": "Financial entities shall subject ICT systems, tools and processes to a programme of digital operational resilience testing \u2014 vulnerability assessments, gap analyses and like-for-like tests at risk-proportionate frequency, critical functions tested at least yearly by independent parties, plus threat-led penetration testing (TLPT) for significant entities (Articles 24\u201326).",
                   "mandatory": true,
                   "rationale": "A risk-proportionate testing programme evidences that resilience controls actually work, including on AI-supported systems.",
                   "controls": [
@@ -141,12 +394,81 @@
               "text": "Requirements for TLPT testers",
               "requirements": [
                 {
-                  "text": "Financial entities may only use TLPT testers of the highest suitability and reputability — technically capable, certified or bound by codes of conduct, independently assured and insured — whether external or, with safeguards, internal (Article 27).",
+                  "text": "Financial entities may only use TLPT testers of the highest suitability and reputability \u2014 technically capable, certified or bound by codes of conduct, independently assured and insured \u2014 whether external or, with safeguards, internal (Article 27).",
                   "mandatory": true,
                   "rationale": "Tester suitability conditions protect the integrity of threat-led tests on live networks.",
                   "controls": [
                     {
                       "description": "Keep a tester suitability register (certification, insurance, independence, conflict-of-interest safeguards) for every TLPT engagement.",
+                      "type": "DOCUMENTATION",
+                      "status": "DRAFT"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "number": "Article 24",
+              "text": "Digital operational resilience testing programme",
+              "requirements": [
+                {
+                  "text": "Financial entities other than microenterprises shall establish, maintain and periodically review a sound and comprehensive digital operational resilience testing programme as part of the ICT risk management framework, follow a risk-based approach, have tests performed by independent internal or external parties with conflicts of interest managed, prioritise, classify and remedy everything the tests reveal with an internal validation method, and test all ICT systems and applications supporting critical or important functions at least yearly (Article 24).",
+                  "mandatory": true,
+                  "rationale": "The programme is what makes the annual independent test of critical systems auditable rather than aspirational.",
+                  "controls": [
+                    {
+                      "description": "Maintain the testing plan with criticality tiers, independence arrangements and remediation tracking to closure.",
+                      "type": "PROCESS",
+                      "status": "DRAFT"
+                    },
+                    {
+                      "description": "Validate internally that every finding from testing has an owner, a fix and evidence of effectiveness.",
+                      "type": "REVIEW",
+                      "status": "DRAFT"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "number": "Article 25",
+              "text": "Testing of ICT tools and systems",
+              "requirements": [
+                {
+                  "text": "The resilience-testing programme shall execute appropriate tests in proportion to risk \u2014 vulnerability assessments and scans, open-source and network security analyses, gap analyses, physical security reviews, questionnaires, source-code review where feasible, scenario-based and performance testing, compatibility and regression testing, and penetration testing; central securities depositories and central counterparties must run vulnerability assessments before deploying or redeploying applications, infrastructure components or ICT services supporting critical or important functions (Article 25).",
+                  "mandatory": true,
+                  "rationale": "Like-for-like and pre-deployment testing catches the defects that monitoring alone will not surface until an incident.",
+                  "controls": [
+                    {
+                      "description": "Select the test types per system from the Article 25 menu and record coverage against the asset inventory.",
+                      "type": "DOCUMENTATION",
+                      "status": "DRAFT"
+                    },
+                    {
+                      "description": "Gate deployment of changes to systems supporting critical functions on completed vulnerability assessment.",
+                      "type": "PROCESS",
+                      "status": "DRAFT"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "number": "Article 26",
+              "text": "Advanced testing based on threat-led penetration testing",
+              "requirements": [
+                {
+                  "text": "Financial entities within the specified scope shall carry out threat-led penetration testing at least every three years under the TIBER-EU methodology, covering several or all critical or important functions on live production systems, with the scope derived from an assessment of which functions are critical and validated by the competent authority; where ICT third-party providers fall inside scope the entity must secure their participation while keeping full responsibility for compliance, and may substitute alternative testing where provider participation would harm the quality, security or confidentiality of services to customers outside the financial sector (Article 26).",
+                  "mandatory": true,
+                  "rationale": "TLPT is the regime's test of real-world attack paths on live systems, so provider and subcontractor involvement cannot be left out of scope by default.",
+                  "controls": [
+                    {
+                      "description": "Maintain the TLPT scope assessment, tester reports and regulatory summary, with findings remediated in the agreed window.",
+                      "type": "TESTING",
+                      "status": "DRAFT"
+                    },
+                    {
+                      "description": "Contract TLPT participation rights with ICT providers supporting in-scope functions, including the red-team agreement framework.",
                       "type": "DOCUMENTATION",
                       "status": "DRAFT"
                     }
@@ -161,11 +483,11 @@
           "text": "Management of ICT third-party risk",
           "sections": [
             {
-              "number": "Articles 28–30",
+              "number": "Articles 28\u201330",
               "text": "Third-party ICT risk management",
               "requirements": [
                 {
-                  "text": "Financial entities must manage ICT-related risks arising from ICT third-party providers — including providers of AI services — maintain a register of information of all contractual ICT arrangements, and apply the required contractual provisions of Article 30 (Articles 28–30).",
+                  "text": "Financial entities must manage ICT-related risks arising from ICT third-party providers \u2014 including providers of AI services \u2014 maintain a register of information of all contractual ICT arrangements, and apply the required contractual provisions of Article 30 (Articles 28\u201330).",
                   "mandatory": true,
                   "rationale": "Third-party ICT and AI dependencies concentrate operational risk; the register and contract clauses make it manageable and exitable.",
                   "controls": [
@@ -186,17 +508,86 @@
               ]
             },
             {
-              "number": "Articles 31–34",
+              "number": "Articles 31\u201334",
               "text": "Oversight of critical ICT third-party providers (authority duty)",
               "requirements": [
                 {
-                  "text": "DORA's Chapter V Section II sets EU-level oversight of designated critical ICT third-party providers — designation and Lead Overseer appointment (Art 31), the Oversight Forum (Art 32), annual oversight plans (Art 33) and the Joint Oversight Network (Art 34). The obligations fall on the ESAs and Lead Overseers, carried here because critical-provider status materially affects entities' third-party AI dependencies.",
+                  "text": "DORA's Chapter V Section II sets EU-level oversight of designated critical ICT third-party providers \u2014 designation and Lead Overseer appointment (Art 31), the Oversight Forum (Art 32), annual oversight plans (Art 33) and the Joint Oversight Network (Art 34). The obligations fall on the ESAs and Lead Overseers, carried here because critical-provider status materially affects entities' third-party AI dependencies.",
                   "mandatory": false,
                   "rationale": "Provider designation outcomes change the entity's dependency risk profile even though the duty sits with the authorities.",
                   "controls": [
                     {
                       "description": "Monitor designation lists of critical ICT third-party providers and reassess concentration risk for AI dependencies on designated providers.",
                       "type": "MONITORING",
+                      "status": "DRAFT"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "number": "Article 28",
+              "text": "General principles for third-party ICT risk",
+              "requirements": [
+                {
+                  "text": "Financial entities shall manage ICT third-party risk as an integral part of ICT risk under the framework, remaining fully responsible at all times for their own compliance while taking proportionate account of the risk profile, materiality and criticality of the outsourced functions and of the provider's reliance on subcontractors; they shall set and periodically review a strategy for third-party ICT risk, maintain a register of information for all contractual arrangements on ICT and ICT-related services including data locations and processing, identify and assess risks when entering, renewing and during the life of arrangements, and audit the risk-management strategies of providers of critical or important functions (Article 28).",
+                  "mandatory": true,
+                  "rationale": "The register and the accountability principle are what prevent provider chains from becoming a blind spot in the entity's own resilience posture.",
+                  "controls": [
+                    {
+                      "description": "Keep the register of information complete for all ICT contracts, flagging AI-service providers and subcontracting chains.",
+                      "type": "DOCUMENTATION",
+                      "status": "DRAFT"
+                    },
+                    {
+                      "description": "Perform documented risk assessment at selection, renewal and periodically during the life of material ICT arrangements.",
+                      "type": "REVIEW",
+                      "status": "DRAFT"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "number": "Article 29",
+              "text": "Preliminary assessment of ICT concentration risk",
+              "requirements": [
+                {
+                  "text": "Before concluding contractual arrangements for ICT services supporting critical or important functions, financial entities shall assess whether the arrangement would mean relying on a provider that is not easily substitutable, or stacking multiple arrangements with the same or closely connected providers; they shall weigh the costs and benefits of alternatives such as using different providers against their digital resilience strategy, and shall notify the competent authority of any type of arrangement identified by the technical standards that leads to a critical dependency, in advance of entering into it (Article 29).",
+                  "mandatory": true,
+                  "rationale": "Concentration risk is where one provider outage becomes a sector event; the preliminary assessment makes that visible before signature.",
+                  "controls": [
+                    {
+                      "description": "Document the substitutability and concentration analysis for each material ICT contract before execution.",
+                      "type": "DOCUMENTATION",
+                      "status": "DRAFT"
+                    },
+                    {
+                      "description": "Track and submit dependency notifications where an arrangement creates a critical concentration.",
+                      "type": "PROCESS",
+                      "status": "DRAFT"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "number": "Article 30",
+              "text": "Key contractual provisions",
+              "requirements": [
+                {
+                  "text": "Rights and obligations between a financial entity and its ICT third-party provider shall be set out in one written contract including the service levels, and the arrangement shall at least specify the functions and services provided and where they and the data are located with advance notice of any change, availability, authenticity, integrity and confidentiality protections, access continuation in emergency including business continuity and disaster recovery access, availability of data and ICT services in a transferable format with exit assistance and the right to test removal plans, termination rights including for breach of Union law, network and information security requirements with ongoing testing and monitoring, notifications of ICT-related incidents with guaranteed access to logs and monitoring data, subcontracting conditions and approvals including continuation rights on change of subprovider, oversight and audit rights with termination for obstruction, and the applicable jurisdiction and governing law (Article 30).",
+                  "mandatory": true,
+                  "rationale": "These clauses are the exit and oversight machinery: without them a provider incident or withdrawal is not containable by the entity.",
+                  "controls": [
+                    {
+                      "description": "Add the Article 30 clause set to ICT contract templates and check compliance on renewal.",
+                      "type": "DOCUMENTATION",
+                      "status": "DRAFT"
+                    },
+                    {
+                      "description": "Maintain evidence of audit and access rights being exercisable, including exit and transferability testing.",
+                      "type": "REVIEW",
                       "status": "DRAFT"
                     }
                   ]
@@ -214,7 +605,7 @@
               "text": "Cyber threat information sharing",
               "requirements": [
                 {
-                  "text": "Financial entities may exchange cyber threat information and intelligence — indicators of compromise, tactics, techniques and procedures, alerts — within trusted communities under arrangements that protect business confidentiality, personal data and competition rules (Article 45). The article is permissive: it opens a lawful sharing route rather than imposing an obligation.",
+                  "text": "Financial entities may exchange cyber threat information and intelligence \u2014 indicators of compromise, tactics, techniques and procedures, alerts \u2014 within trusted communities under arrangements that protect business confidentiality, personal data and competition rules (Article 45). The article is permissive: it opens a lawful sharing route rather than imposing an obligation.",
                   "mandatory": false,
                   "rationale": "Participation in threat-intelligence sharing improves incident detection; the safeguards determine whether the route is lawful for the entity.",
                   "controls": [
