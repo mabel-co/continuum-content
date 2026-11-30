@@ -64,7 +64,7 @@
     },
     "uk-fca": {
       "title": "FCA Guidance on AI/ML",
-      "source_url": "https://www.fca.org.uk/publication/policy/fp-24-04.pdf",
+      "source_url": "https://www.fca.org.uk/firms/artificial-intelligence",
       "licence_basis": "OGL-3.0",
       "attribution": "Contains our own-language mapping summaries derived from FCA Financial Policy Note 04/2024 (artificial intelligence and machine learning). Source material is Crown copyright; the Open Government Licence v3.0 terms apply to any material this mapping summarises, and the authoritative text remains the version published by the FCA.",
       "derivation": "own-language",
@@ -112,7 +112,7 @@
     },
     "uk-ai-principles": {
       "title": "UK AI White Paper — 5 Principles",
-      "source_url": "https://www.gov.uk/government/publications/ai-future-finding-the-right-time-to-act",
+      "source_url": "https://www.gov.uk/government/publications/a-pro-innovation-approach-to-ai-regulation",
       "licence_basis": "reference-only",
       "attribution": "Contains our own-language summaries of the five cross-sector AI principles set out in UK Government publications on gov.uk. Source material is Crown copyright; the authoritative wording remains the version published on gov.uk and these pointers are provided for reference.",
       "derivation": "own-language",
@@ -124,7 +124,7 @@
     },
     "ico-guidance": {
       "title": "ICO AI & Data Protection Guidance",
-      "source_url": "https://www.informationstandardscentre.org/standards/10004092/",
+      "source_url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/",
       "licence_basis": "reference-only",
       "attribution": "Contains our own-language mapping summaries derived from ICO (Information Commissioner's Office) guidance on AI and data protection, in particular DPIAs and automated decision-making. Source material is Crown copyright; the authoritative text remains the version published by the regulator and these pointers are provided for reference.",
       "derivation": "own-language",

@@ -25,10 +25,10 @@ Two files per set (where present):
 
 | Framework | Set | Source |
 |---|---|---|
-| [FCA Guidance on AI/ML](content-pack/uk-fca/) | `uk-fca` | https://www.fca.org.uk/publication/policy/fp-24-04.pdf |
+| [FCA Guidance on AI/ML](content-pack/uk-fca/) | `uk-fca` | https://www.fca.org.uk/firms/artificial-intelligence |
 | [PRA Model Risk Management — SS1/23](content-pack/pra-ai-guidance/) | `pra-ai-guidance` | https://www.bankofengland.co.uk/prudential-regulation/publication/2023/may/model-risk-management-principles-for-banks-ss |
-| [UK AI White Paper — 5 Principles](content-pack/uk-ai-principles/) | `uk-ai-principles` | https://www.gov.uk/government/publications/ai-future-finding-the-right-time-to-act |
-| [ICO AI & Data Protection Guidance](content-pack/ico-guidance/) | `ico-guidance` | https://www.informationstandardscentre.org/standards/10004092/ |
+| [UK AI White Paper — 5 Principles](content-pack/uk-ai-principles/) | `uk-ai-principles` | https://www.gov.uk/government/publications/a-pro-innovation-approach-to-ai-regulation |
+| [ICO AI & Data Protection Guidance](content-pack/ico-guidance/) | `ico-guidance` | https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/ |
 | [ICAEW — AI Standards and Guidance](content-pack/icaew-ai-standards/) | `icaew-ai-standards` | https://www.icaew.com/technical/technology/artificial-intelligence/managing-risks/ai-governance-10-essential-questions-for-responsible-adoption |
 ## United States
 

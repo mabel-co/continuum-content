@@ -45,7 +45,7 @@ Contains our own-language mapping summaries derived from Directive (EU) 2022/255
 
 ## FCA Guidance on AI/ML
 
-- Source: https://www.fca.org.uk/publication/policy/fp-24-04.pdf
+- Source: https://www.fca.org.uk/firms/artificial-intelligence
 - Licence basis: OGL-3.0
 - Derivation: own-language (verified 2026-10-08)
 
@@ -77,7 +77,7 @@ References ISO/IEC 23894 (AI guidance on risk management) by clause number only.
 
 ## UK AI White Paper — 5 Principles
 
-- Source: https://www.gov.uk/government/publications/ai-future-finding-the-right-time-to-act
+- Source: https://www.gov.uk/government/publications/a-pro-innovation-approach-to-ai-regulation
 - Licence basis: reference-only
 - Derivation: own-language (verified 2026-10-08)
 
@@ -85,7 +85,7 @@ Contains our own-language summaries of the five cross-sector AI principles set o
 
 ## ICO AI & Data Protection Guidance
 
-- Source: https://www.informationstandardscentre.org/standards/10004092/
+- Source: https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/
 - Licence basis: reference-only
 - Derivation: own-language (verified 2026-10-08)
 
